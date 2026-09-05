@@ -1,0 +1,30 @@
+[
+    {
+        "codigo": "P001",
+        "nombre": "pizza",
+        "categoria": "comida",
+        "precio": 3.0,
+        "stock": 6
+    },
+    {
+        "codigo": "s003",
+        "nombre": "batidos",
+        "categoria": "bebida",
+        "precio": 0.75,
+        "stock": 10
+    },
+    {
+        "codigo": "c123",
+        "nombre": "Bocaditos",
+        "categoria": "Dulce",
+        "precio": 2.5,
+        "stock": 10
+    },
+    {
+        "codigo": "E123",
+        "nombre": "Longaniza",
+        "categoria": "Comida",
+        "precio": 8.0,
+        "stock": 8
+    }
+]
